@@ -1,0 +1,171 @@
+﻿.custom-iblock-list {
+    font-family: 'Arial', 'Helvetica Neue', Helvetica, sans-serif;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+/* ЗАГОЛОВОК С ГРАДИЕНТОМ И ЗАКРУГЛЕННЫМИ УГЛАМИ */
+.custom-iblock-list__header-gradient {
+    font-size: 18px;
+    font-weight: bold;
+    color: #fff; /* Белый текст для контраста с градиентом */
+    margin: 0 0 20px 0;
+    padding: 12px 20px;
+    line-height: 1.2;
+    border-radius: 10px; /* Закругленные углы */
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); /* Сине-сиреневый градиент */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    display: inline-block; /* Чтобы фон занимал только ширину текста */
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2); /* Легкая тень для текста */
+}
+
+/* Убираем старые стили заголовков */
+.custom-iblock-list__header-simple,
+.custom-iblock-list__header-compact,
+.custom-iblock-list__count {
+    display: none;
+}
+
+.custom-iblock-list__items {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.custom-iblock-item {
+    background: #fff;
+    border: 1px solid #e1e8ed;
+    border-radius: 8px;
+    padding: 20px;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.custom-iblock-item:hover {
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transform: translateY(-2px);
+}
+
+.custom-iblock-item__content {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.custom-iblock-item__header {
+    border-bottom: 1px solid #f0f0f0;
+    padding-bottom: 10px;
+}
+
+.custom-iblock-item__date {
+    color: #666;
+    font-size: 12px;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.custom-iblock-item__title {
+    margin: 0;
+    font-size: 20px;
+    color: #2c3e50;
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+.custom-iblock-item__description {
+    color: #555;
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.custom-iblock-item__description strong {
+    color: #2c3e50;
+    font-weight: 600;
+}
+
+.custom-iblock-item__meta {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding-top: 15px;
+    border-top: 1px dashed #e0e0e0;
+    font-size: 13px;
+}
+
+.custom-iblock-item__section-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.custom-iblock-item__section {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #667eea;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 12px;
+    font-weight: 500;
+    font-size: 12px;
+}
+
+.custom-icon-section {
+    width: 8px;
+    height: 8px;
+    background: white;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.custom-iblock-item__separator {
+    border: none;
+    height: 1px;
+    background: linear-gradient(to right, transparent, #667eea, transparent);
+    margin: 10px 0 0 0;
+}
+
+.custom-alert {
+    padding: 15px;
+    border-radius: 5px;
+    margin: 20px 0;
+    border: 1px solid transparent;
+    font-size: 14px;
+}
+
+.custom-alert-danger {
+    background-color: #f8d7da;
+    color: #721c24;
+    border-color: #f5c6cb;
+}
+
+.custom-alert-info {
+    background-color: #d1ecf1;
+    color: #0c5460;
+    border-color: #bee5eb;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .custom-iblock-list {
+        padding: 15px;
+    }
+    
+    .custom-iblock-list__header-gradient {
+        font-size: 16px;
+        padding: 10px 15px;
+        border-radius: 8px;
+        display: block; /* На мобильных - на всю ширину */
+        text-align: center;
+    }
+    
+    .custom-iblock-item {
+        padding: 15px;
+    }
+    
+    .custom-iblock-item__title {
+        font-size: 18px;
+    }
+}
